@@ -14,7 +14,7 @@ const timestepInfo = {
     temperature: { value: 0, trend: 0 },
     total_energy: { value: 0, trend: -1 },
     potential_energy: { value: 0, trend: 1 },
-    van_der_walls_energy: { value: 0, trend: 0 },
+    van_der_waals_energy: { value: 0, trend: 0 },
     coulomb_energy: { value: 0, trend: 0 },
     bonds_energy: { value: 0, trend: 0 },
     angles_energy: { value: 0, trend: 0 },

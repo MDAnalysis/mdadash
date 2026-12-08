@@ -33,7 +33,7 @@ class EnergyWidgetBase:
     * ``angles_energy`` - Angles Energy
     * ``dihedrals_energy`` - Dihedrals Energy
     * ``improper_dihedrals_energy`` - Improper Dihedrals Energy
-    * ``van_der_walls_energy`` - Van Der Waals Energy
+    * ``van_der_waals_energy`` - Van Der Waals Energy
 
     .. note::
         Energies are only available in the timestep data for streaming trajectories.
@@ -310,7 +310,7 @@ class VanDerWaalsEnergy(EnergyWidgetBase, WidgetBase):
 
     name = "Van Der Waals Energy"
     description = "Plot of Van Der Waals Energy"
-    data_key = "van_der_walls_energy"
+    data_key = "van_der_waals_energy"
 
 
 class CoulombInteractionEnergy(EnergyWidgetBase, WidgetBase):

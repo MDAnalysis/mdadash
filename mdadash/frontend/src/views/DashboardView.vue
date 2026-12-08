@@ -461,7 +461,7 @@ const energies = [
   { label: 'Absolute temperature', key: 'temperature', units: 'K' },
   { label: 'Total energy', key: 'total_energy' },
   { label: 'Potential energy', key: 'potential_energy' },
-  { label: 'Van der Waals energy', key: 'van_der_walls_energy' },
+  { label: 'Van der Waals energy', key: 'van_der_waals_energy' },
   { label: 'Coulomb interaction energy', key: 'coulomb_energy' },
   { label: 'Bonds energy', key: 'bonds_energy' },
   { label: 'Angles energy', key: 'angles_energy' },
