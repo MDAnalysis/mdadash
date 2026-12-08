@@ -146,11 +146,11 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install pipx twine
+          pip install build twine
 
       - name: Build package
         run: |
-          python -m pipx run build
+          python -m build
 
       - name: Check package build
         run: |

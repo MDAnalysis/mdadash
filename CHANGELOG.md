@@ -37,6 +37,8 @@ The rules for this file:
 
 <!-- Changes in existing functionality -->
 
+- Updated Van Der Waals energy key changed in imdclient 0.3.0 (PR #123)
+
 ### Deprecated
 
 <!-- Soon-to-be removed features -->
