@@ -34,7 +34,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install pipx twine
+          pip install "pipx<1.19.3" twine
 
       - name: Build package
         run: |
