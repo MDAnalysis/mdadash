@@ -34,11 +34,11 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install build twine
+          pip install pipx twine
 
       - name: Build package
         run: |
-          python -m build
+          python -m pipx run build
 
       - name: Check package build
         run: |
