@@ -57,6 +57,7 @@ The dashboard provides an easy-to-use interface to monitor and control simulatio
 
 - Customizable dashboard grid layout
 - Real-time plots
+  - Customizable inputs with real-time changes
 - Simulation control
   - Connect / Disconnect / Pause / Resume
 
@@ -88,9 +89,11 @@ The dashboard provides an easy-to-use interface to monitor and control simulatio
 - Batching
   - Support for running widgets in batch mode
   - Support for buffered access and [AnalysisBase](https://docs.mdanalysis.org/stable/documentation_pages/analysis/base.html#MDAnalysis.analysis.base.AnalysisBase) based classes
+  - Support for vectorized operations in a batch
   - See [Batching](https://mdadash.readthedocs.io/en/latest/batching.html) in documentation
 - Parallelization
   - Support for running widgets in parallel
+  - Support for shared memory to reduce serialization and de-serialization overheads
   - See [Parallelization](https://mdadash.readthedocs.io/en/latest/parallelization.html) in documentation
 - Scalable architecture
   - See [Architecture](https://mdadash.readthedocs.io/en/latest/architecture.html) in documentation
