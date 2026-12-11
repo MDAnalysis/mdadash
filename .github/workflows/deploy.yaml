@@ -36,7 +36,7 @@ jobs:
         run: |
           pip install pipx twine
 
-      - name: Build package
+      - name: Set pipx paths
         run: |
           pipx_dir=$(mktemp -d "$RUNNER_TEMP/pipx.XXXXXX")
           {
@@ -44,6 +44,10 @@ jobs:
             printf 'PIPX_BIN_DIR=%s/bin\n' "$pipx_dir"
             printf 'PIPX_MAN_DIR=%s/man\n' "$pipx_dir"
           } >> "$GITHUB_ENV"
+          printf '%s/bin\n' "$pipx_dir" >> "$GITHUB_PATH"
+
+      - name: Build package
+        run: |
           python -m pipx run build
 
       - name: Check package build
