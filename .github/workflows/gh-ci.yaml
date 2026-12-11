@@ -156,7 +156,6 @@ jobs:
             printf 'PIPX_BIN_DIR=%s/bin\n' "$pipx_dir"
             printf 'PIPX_MAN_DIR=%s/man\n' "$pipx_dir"
           } >> "$GITHUB_ENV"
-        run: |
           python -m pipx run build
 
       - name: Check package build
